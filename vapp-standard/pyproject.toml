@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vapp-standard"
+version = "0.1.0"
+description = "Chuẩn hóa dữ liệu danh tính cho VAPP: Họ tên, SĐT, CCCD"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Tuan Do"}]
+keywords = ["vietnamese", "normalize", "name", "phone", "cccd", "vn"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Developers",
+  "Topic :: Text Processing :: Linguistic"
+]
+dependencies = [
+  "phonenumbers"
+]
+
+[project.urls]
+Homepage = "https://pypi.org/project/vapp-standard/"
+Repository = "https://github.com/thiendao1407/vapp-standard"
+
+[tool.setuptools.packages.find]
+where = ["src"]
